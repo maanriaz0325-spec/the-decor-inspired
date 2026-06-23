@@ -1,0 +1,3 @@
+# No advertising network configured yet.
+# When you set up Google AdSense, set the publisher id in the dashboard and this
+# file will read: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
